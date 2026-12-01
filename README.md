@@ -2,6 +2,34 @@
 
 Aplikasi desktop JavaFX untuk mencatat nilai mata kuliah dan mencoba skenario target nilai. Data aktual disimpan di SQLite lokal. Buka tab **What If** untuk mencoba asumsi tanpa mengubah data aktual.
 
+## Tampilan Aplikasi
+
+Tangkapan layar WhatIf? Desktop v1.0.0 di Windows menggunakan data demo.
+
+### Dashboard semester
+
+Sidebar menampilkan Semester 1–3, dengan ringkasan mata kuliah, SKS, dan indeks untuk semester yang dipilih.
+
+![Dashboard Semester 3 dengan daftar Semester 1–3 dan ringkasan akademik](docs/screenshots/showcase/01-dashboard-semester.png)
+
+### Nilai aktual
+
+Mata kuliah PBO menampilkan kategori, bobot, dan nilai yang sudah dicatat. Nilai UAS masih kosong.
+
+![Nilai Aktual PBO dengan kategori, bobot, dan nilai UAS yang belum diisi](docs/screenshots/showcase/02-nilai-aktual.png)
+
+### Simulasi What If
+
+Pada Matematika Diskrit II, nilai UTS 30/100 dan asumsi tugas 70/100 menghasilkan kebutuhan UAS 74/100 untuk mencapai C (60%). Bobot Tugas, UTS, dan UAS masing-masing 20%, 30%, dan 50%.
+
+![Simulasi Matematika Diskrit II dengan target C dan kebutuhan UAS 74 dari 100](docs/screenshots/showcase/03-simulasi-what-if.png)
+
+### Perencana IP/IPK
+
+Perencana menampilkan target IP semester, status ketercapaian, dan indeks maksimum dari data demo.
+
+![Perencana IP Semester 3 dengan target, status, dan batas maksimum](docs/screenshots/showcase/04-perencana-ip-ipk.png)
+
 ## Menjalankan aplikasi
 
 Pasang **JDK 21**, lalu cek `java -version` dan `javac -version`. Jika beberapa JDK terpasang, arahkan `JAVA_HOME` ke JDK 21. Maven Wrapper mengambil Maven dan dependensi pada build pertama. Aplikasi dijalankan di sesi desktop grafis dan dapat dipakai secara luring sesudah dependensinya tersedia.
