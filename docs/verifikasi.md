@@ -20,15 +20,15 @@ JavaFX melaporkan judul dirender sebagai **Merriweather Bold (Bold)** dan teks i
 
 | Kondisi | Tangkapan layar |
 | --- | --- |
-| Pembukaan awal dengan data kosong | [01-kosong.png](screenshots/01-kosong.png) |
-| Nilai aktual yang masih sementara | [02-aktual.png](screenshots/02-aktual.png) |
-| Target 82,1% dan saran 73,65 | [03-proyeksi.png](screenshots/03-proyeksi.png) |
-| Target ambigu dan hasil disembunyikan | [04-target-invalid.png](screenshots/04-target-invalid.png) |
-| Baris yang dikeluarkan tetap terlihat | [05-dikeluarkan.png](screenshots/05-dikeluarkan.png) |
-| Saran di atas maksimum pada 960 × 680 | [06-bonus-960x680.png](screenshots/06-bonus-960x680.png) |
-| Penghapusan kategori berisi penilaian diblokir | [07-kategori.png](screenshots/07-kategori.png) |
-| Formulir mempertahankan draf ketika simpan gagal | [08-simpan-gagal.png](screenshots/08-simpan-gagal.png) |
-| Skala JavaFX 125% | [09-skala-125.png](screenshots/09-skala-125.png) |
+| Pembukaan awal dengan data kosong | [01-kosong.png](https://github.com/rahadyand/What-if/blob/dadd3b7b4f8796b63a5e509008b1d2f31082894b/docs/screenshots/01-kosong.png) |
+| Nilai aktual yang masih sementara | [02-aktual.png](https://github.com/rahadyand/What-if/blob/dadd3b7b4f8796b63a5e509008b1d2f31082894b/docs/screenshots/02-aktual.png) |
+| Target 82,1% dan saran 73,65 | [03-proyeksi.png](https://github.com/rahadyand/What-if/blob/dadd3b7b4f8796b63a5e509008b1d2f31082894b/docs/screenshots/03-proyeksi.png) |
+| Target ambigu dan hasil disembunyikan | [04-target-invalid.png](https://github.com/rahadyand/What-if/blob/dadd3b7b4f8796b63a5e509008b1d2f31082894b/docs/screenshots/04-target-invalid.png) |
+| Baris yang dikeluarkan tetap terlihat | [05-dikeluarkan.png](https://github.com/rahadyand/What-if/blob/dadd3b7b4f8796b63a5e509008b1d2f31082894b/docs/screenshots/05-dikeluarkan.png) |
+| Saran di atas maksimum pada 960 × 680 | [06-bonus-960x680.png](https://github.com/rahadyand/What-if/blob/dadd3b7b4f8796b63a5e509008b1d2f31082894b/docs/screenshots/06-bonus-960x680.png) |
+| Penghapusan kategori berisi penilaian diblokir | [07-kategori.png](https://github.com/rahadyand/What-if/blob/dadd3b7b4f8796b63a5e509008b1d2f31082894b/docs/screenshots/07-kategori.png) |
+| Formulir mempertahankan draf ketika simpan gagal | [08-simpan-gagal.png](https://github.com/rahadyand/What-if/blob/dadd3b7b4f8796b63a5e509008b1d2f31082894b/docs/screenshots/08-simpan-gagal.png) |
+| Skala JavaFX 125% | [09-skala-125.png](https://github.com/rahadyand/What-if/blob/dadd3b7b4f8796b63a5e509008b1d2f31082894b/docs/screenshots/09-skala-125.png) |
 
 ## Batas verifikasi referensi
 
@@ -48,7 +48,7 @@ Arsip sumber lolos pemeriksaan ZIP. Git bundle memuat riwayat lengkap hingga `d4
 
 `./mvnw clean verify` lulus dengan 16 tes sumber di Linux. POM dan versi dependensi runtime tetap sama. Maven menyelesaikan artefak JavaFX dengan classifier `win`. Header PE `glass.dll` pada JavaFX dan `sqlitejdbc.dll` pada SQLite JDBC diperiksa sebagai x64. Script PowerShell Windows lolos parsing pada PowerShell 7.4 dan berhenti pada pemeriksaan platform ketika dijalankan di Linux.
 
-**Uji paket Linux.** Adaptasi alur yang sama untuk Linux membuat app-image dengan JDK 21 beserta ZIP, notis lisensi, dan manifest hash. Hash ZIP serta manifest berkas hasil ekstraksi cocok. Launcher hasil ekstraksi berjalan dari folder berspasi dengan `JAVA_HOME` dilepas dan PATH kosong dari executable Java maupun Maven. Uji menggunakan basis data demo terisolasi. Pada 1366 × 768, launcher membuka layar kosong, menyimpan data, memproyeksikan 82,1% dengan saran 73,65, menyembunyikan hasil untuk target ambigu, dan menampilkan kebutuhan bonus. Pengecualian, penyertaan kembali, pembatalan konfirmasi, serta penutupan dan pembukaan ulang berhasil. Setelah buka ulang, nilai Kuis tetap 49,5, nilai Ujian tetap kosong, dan target What If kembali ke 85%. Log launcher melaporkan Merriweather Bold dan System Regular. [Tangkapan layar app-image Linux](screenshots/10-linux-app-image.png)
+**Uji paket Linux.** Adaptasi alur yang sama untuk Linux membuat app-image dengan JDK 21 beserta ZIP, notis lisensi, dan manifest hash. Hash ZIP serta manifest berkas hasil ekstraksi cocok. Launcher hasil ekstraksi berjalan dari folder berspasi dengan `JAVA_HOME` dilepas dan PATH kosong dari executable Java maupun Maven. Uji menggunakan basis data demo terisolasi. Pada 1366 × 768, launcher membuka layar kosong, menyimpan data, memproyeksikan 82,1% dengan saran 73,65, menyembunyikan hasil untuk target ambigu, dan menampilkan kebutuhan bonus. Pengecualian, penyertaan kembali, pembatalan konfirmasi, serta penutupan dan pembukaan ulang berhasil. Setelah buka ulang, nilai Kuis tetap 49,5, nilai Ujian tetap kosong, dan target What If kembali ke 85%. Log launcher melaporkan Merriweather Bold dan System Regular. [Tangkapan layar app-image Linux](https://github.com/rahadyand/What-if/blob/dadd3b7b4f8796b63a5e509008b1d2f31082894b/docs/screenshots/10-linux-app-image.png)
 
 **Pemeriksaan yang tertahan.** Drive `D:` dan bukti investigasi tetap tidak terpasang. Pengujian Windows native, font Windows, DPI Windows, pembuatan Windows app-image, dan pengujian EXE hasil ekstraksi masih tertahan karena sesi ini tidak menyediakan host Windows. Langkah build dan verifikasi Windows tersedia di [panduan app-image](kemas-windows.md).
 
@@ -62,14 +62,14 @@ Probe antarmuka JavaFX berjalan pada desktop virtual Linux dalam ukuran 1366 × 
 
 | Kondisi | Tangkapan layar |
 | --- | --- |
-| Workspace kosong | [11-kosong.png](screenshots/11-kosong.png) |
-| Draf bobot 99,99% | [12-bobot-invalid.png](screenshots/12-bobot-invalid.png) |
-| Nilai sementara dan kontribusi | [13-nilai-sementara.png](screenshots/13-nilai-sementara.png) |
-| Target 85% dan maksimum 76,25% | [14-target-tidak-tercapai.png](screenshots/14-target-tidak-tercapai.png) |
-| Draf belum disimpan | [15-skenario-diubah.png](screenshots/15-skenario-diubah.png) |
-| Skenario tersimpan | [16-skenario-tersimpan.png](screenshots/16-skenario-tersimpan.png) |
-| Perbandingan skenario | [17-bandingkan.png](screenshots/17-bandingkan.png) |
-| Data dasar lama pada 960 × 650 | [18-data-dasar-lama-960x650.png](screenshots/18-data-dasar-lama-960x650.png) |
+| Workspace kosong | [11-kosong.png](https://github.com/rahadyand/What-if/blob/dadd3b7b4f8796b63a5e509008b1d2f31082894b/docs/screenshots/11-kosong.png) |
+| Draf bobot 99,99% | [12-bobot-invalid.png](https://github.com/rahadyand/What-if/blob/dadd3b7b4f8796b63a5e509008b1d2f31082894b/docs/screenshots/12-bobot-invalid.png) |
+| Nilai sementara dan kontribusi | [13-nilai-sementara.png](https://github.com/rahadyand/What-if/blob/dadd3b7b4f8796b63a5e509008b1d2f31082894b/docs/screenshots/13-nilai-sementara.png) |
+| Target 85% dan maksimum 76,25% | [14-target-tidak-tercapai.png](https://github.com/rahadyand/What-if/blob/dadd3b7b4f8796b63a5e509008b1d2f31082894b/docs/screenshots/14-target-tidak-tercapai.png) |
+| Draf belum disimpan | [15-skenario-diubah.png](https://github.com/rahadyand/What-if/blob/dadd3b7b4f8796b63a5e509008b1d2f31082894b/docs/screenshots/15-skenario-diubah.png) |
+| Skenario tersimpan | [16-skenario-tersimpan.png](https://github.com/rahadyand/What-if/blob/dadd3b7b4f8796b63a5e509008b1d2f31082894b/docs/screenshots/16-skenario-tersimpan.png) |
+| Perbandingan skenario | [17-bandingkan.png](https://github.com/rahadyand/What-if/blob/dadd3b7b4f8796b63a5e509008b1d2f31082894b/docs/screenshots/17-bandingkan.png) |
+| Data dasar lama pada 960 × 650 | [18-data-dasar-lama-960x650.png](https://github.com/rahadyand/What-if/blob/dadd3b7b4f8796b63a5e509008b1d2f31082894b/docs/screenshots/18-data-dasar-lama-960x650.png) |
 
 ## Preset kategori dan saran penilaian
 
@@ -77,7 +77,7 @@ Probe antarmuka JavaFX berjalan pada desktop virtual Linux dalam ukuran 1366 × 
 
 Probe JavaFX memakai basis data sementara di desktop virtual Linux. Pada 1366 × 768, probe menambahkan mata kuliah dengan tiga preset aktif dan satu kategori kustom, melihat kekurangan dan kelebihan bobot, lalu menyimpan pada 100%. Editor menyarankan UTS, membiarkan pilihan kosong untuk nama ambigu, nama tanpa kecocokan, atau kecocokan dengan kategori nonaktif, dan menampilkan pesan ketika pengguna memilih UAS. Skor 80/100 pada kategori UAS berbobot 30% menyumbang 24 poin persentase di Nilai Aktual. What If juga menghitung batas 24% pada konfigurasi yang sama. Probe memeriksa saran penilaian hipotetis, penjelasan metode rata-rata persentase, pilihan manual saat nama diubah, pemblokiran penonaktifan, dan data saat aplikasi dibuka lagi pada 960 × 650. Pengujian Windows native dan DPI Windows belum dilakukan untuk perubahan ini.
 
-[Editor preset dan total bobot](screenshots/19-preset-kategori.png) · [Editor penilaian dengan pilihan manual](screenshots/20-saran-kategori-konflik.png)
+[Editor preset dan total bobot](https://github.com/rahadyand/What-if/blob/dadd3b7b4f8796b63a5e509008b1d2f31082894b/docs/screenshots/19-preset-kategori.png) · [Editor penilaian dengan pilihan manual](https://github.com/rahadyand/What-if/blob/dadd3b7b4f8796b63a5e509008b1d2f31082894b/docs/screenshots/20-saran-kategori-konflik.png)
 
 ## Ringkasan target, tabel ringkas, dan nama mata kuliah
 
@@ -96,7 +96,7 @@ Probe JavaFX memakai basis data sementara di desktop virtual Linux. Pada 1366 ×
 
 Probe JavaFX di Linux memakai basis data sementara. Pada 1366 × 768, probe menguji ganti nama, penolakan nama kosong, kegagalan simpan yang tetap menahan isian, dan konsistensi skenario setelah buka ulang. Penilaian, kategori, dan bobot tetap terhubung ke UUID mata kuliah yang sama. Probe juga menguji bobot 99,99% yang ditolak di editor, target invalid, semua ambang dari model Grade, dan pemilihan dua alternatif di ringkasan tanpa mengganggu draf. Untuk 0, 3 dan 11 penilaian, probe memeriksa tinggi tabel terhadap header yang dirender serta batas delapan baris. Pada 960 × 650, gulir halaman mencapai ringkasan, tabel dengan 11 penilaian memiliki gulir sendiri, dan tombol Enter membuka editor penilaian terpilih. Windows native dan DPI Windows belum diuji untuk revisi ini.
 
-[Tabel dan kebutuhan bonus](screenshots/21-target-dan-tabel-ringkas.png) · [Ringkasan per huruf](screenshots/22-ringkasan-per-huruf.png) · [Perbandingan di ringkasan](screenshots/24-bandingkan-di-ringkasan.png) · [Ringkasan pada 960 × 650](screenshots/25-ringkasan-ukuran-kecil.png) · [Delapan baris terlihat dari sebelas](screenshots/26-tabel-sebelas-baris.png)
+[Tabel dan kebutuhan bonus](https://github.com/rahadyand/What-if/blob/dadd3b7b4f8796b63a5e509008b1d2f31082894b/docs/screenshots/21-target-dan-tabel-ringkas.png) · [Ringkasan per huruf](https://github.com/rahadyand/What-if/blob/dadd3b7b4f8796b63a5e509008b1d2f31082894b/docs/screenshots/22-ringkasan-per-huruf.png) · [Perbandingan di ringkasan](https://github.com/rahadyand/What-if/blob/dadd3b7b4f8796b63a5e509008b1d2f31082894b/docs/screenshots/24-bandingkan-di-ringkasan.png) · [Ringkasan pada 960 × 650](https://github.com/rahadyand/What-if/blob/dadd3b7b4f8796b63a5e509008b1d2f31082894b/docs/screenshots/25-ringkasan-ukuran-kecil.png) · [Delapan baris terlihat dari sebelas](https://github.com/rahadyand/What-if/blob/dadd3b7b4f8796b63a5e509008b1d2f31082894b/docs/screenshots/26-tabel-sebelas-baris.png)
 
 ## Logo dan saran nama simulasi
 
@@ -108,10 +108,10 @@ Dialog otomatis memfokuskan dan menyeleksi `Target A-` pada 80% serta `Target 84
 
 | Kondisi | Tangkapan layar |
 | --- | --- |
-| Nilai aktual dan logo pada 1366 × 768 | [Lihat tampilan desktop](screenshots/27-logo-desktop.png) |
-| Saran berdasarkan batas huruf | [Lihat dialog Target A-](screenshots/28-nama-target-huruf.png) |
-| Saran berdasarkan target desimal | [Lihat dialog Target 84,5%](screenshots/29-nama-target-desimal.png) |
-| Skenario dibuka kembali pada 960 × 650 | [Lihat tampilan jendela kecil](screenshots/30-logo-jendela-kecil.png) |
+| Nilai aktual dan logo pada 1366 × 768 | [Lihat tampilan desktop](https://github.com/rahadyand/What-if/blob/dadd3b7b4f8796b63a5e509008b1d2f31082894b/docs/screenshots/27-logo-desktop.png) |
+| Saran berdasarkan batas huruf | [Lihat dialog Target A-](https://github.com/rahadyand/What-if/blob/dadd3b7b4f8796b63a5e509008b1d2f31082894b/docs/screenshots/28-nama-target-huruf.png) |
+| Saran berdasarkan target desimal | [Lihat dialog Target 84,5%](https://github.com/rahadyand/What-if/blob/dadd3b7b4f8796b63a5e509008b1d2f31082894b/docs/screenshots/29-nama-target-desimal.png) |
+| Skenario dibuka kembali pada 960 × 650 | [Lihat tampilan jendela kecil](https://github.com/rahadyand/What-if/blob/dadd3b7b4f8796b63a5e509008b1d2f31082894b/docs/screenshots/30-logo-jendela-kecil.png) |
 
 ## Kartu target dan tabel huruf yang ringkas
 
@@ -121,10 +121,10 @@ Aplikasi JavaFX diuji dengan basis data demo terisolasi pada Linux, di jendela 1
 
 | Kondisi | Tangkapan layar |
 | --- | --- |
-| Sebelum, target B pada fixture yang sama | [Tampilan lama pada 1366 × 768](screenshots/31-target-sebelum.png) |
-| Sesudah, target B dan saran bersyarat 67/100 | [Kartu dan tabel baru pada 1366 × 768](screenshots/32-target-sesudah.png) |
-| Target A di atas maksimum normal | [Penjelasan skor tambahan](screenshots/33-target-di-luar-batas.png) |
-| Skenario dengan dua skor bebas | [Kombinasi pada 960 × 650](screenshots/34-target-kombinasi-960x650.png) |
+| Sebelum, target B pada fixture yang sama | [Tampilan lama pada 1366 × 768](https://github.com/rahadyand/What-if/blob/dadd3b7b4f8796b63a5e509008b1d2f31082894b/docs/screenshots/31-target-sebelum.png) |
+| Sesudah, target B dan saran bersyarat 67/100 | [Kartu dan tabel baru pada 1366 × 768](https://github.com/rahadyand/What-if/blob/dadd3b7b4f8796b63a5e509008b1d2f31082894b/docs/screenshots/32-target-sesudah.png) |
+| Target A di atas maksimum normal | [Penjelasan skor tambahan](https://github.com/rahadyand/What-if/blob/dadd3b7b4f8796b63a5e509008b1d2f31082894b/docs/screenshots/33-target-di-luar-batas.png) |
+| Skenario dengan dua skor bebas | [Kombinasi pada 960 × 650](https://github.com/rahadyand/What-if/blob/dadd3b7b4f8796b63a5e509008b1d2f31082894b/docs/screenshots/34-target-kombinasi-960x650.png) |
 
 ## Batas skor pada target yang tidak dapat dicapai
 
@@ -132,8 +132,8 @@ Maven `clean verify` lulus dengan 37 tes pada Java 21. Dengan 50 poin persentase
 
 Aplikasi JavaFX dijalankan pada Linux dengan basis data demo terisolasi. Tiga bagian diperiksa pada 1366 × 768 dan 960 × 650 saat target serta skenario berubah. Kolom Diperlukan dan judul numerik diperiksa hingga 880 × 590. Skenario dengan dua skor bebas memakai maksimum masing-masing pada target yang tidak dapat dicapai dan tetap menampilkan penjelasan kombinasi untuk target yang bisa dicapai. Asumsi tetap 110 terbaca sesuai nilai yang disimpan.
 
-- [Target A dan A−, dengan Ringkasan dan Diperlukan pada layar yang sama](screenshots/35-batas-maksimum-dan-minimum.png)
-- [Skenario dengan batas 40/40 pada 960 × 650](screenshots/36-batas-40-poin-960x650.png)
+- [Target A dan A−, dengan Ringkasan dan Diperlukan pada layar yang sama](https://github.com/rahadyand/What-if/blob/dadd3b7b4f8796b63a5e509008b1d2f31082894b/docs/screenshots/35-batas-maksimum-dan-minimum.png)
+- [Skenario dengan batas 40/40 pada 960 × 650](https://github.com/rahadyand/What-if/blob/dadd3b7b4f8796b63a5e509008b1d2f31082894b/docs/screenshots/36-batas-40-poin-960x650.png)
 
 ## Tahap 1 — Fondasi Akademik
 
@@ -147,11 +147,11 @@ Pada basis data sintetis versi 1, startup menampilkan **Belum dikelompokkan**. N
 
 | Kondisi | Bukti |
 | --- | --- |
-| Startup basis data kosong | [Dashboard kosong](screenshots/37-dashboard-kosong.png) |
-| Semester aktif, total, dan pintasan | [Dashboard 1366 × 768](screenshots/38-dashboard-semester-aktif.png) |
-| Pemindahan semester, SKS, dan kehadiran | [Pengaturan mata kuliah](screenshots/39-pengaturan-sks-dan-kehadiran.png) |
-| Startup ulang dengan semester aktif | [Dashboard 960 × 650](screenshots/40-dashboard-960x650.png) |
-| Startup setelah migrasi skema 1 | [Belum dikelompokkan](screenshots/41-dashboard-migrasi.png) |
+| Startup basis data kosong | [Dashboard kosong](https://github.com/rahadyand/What-if/blob/dadd3b7b4f8796b63a5e509008b1d2f31082894b/docs/screenshots/37-dashboard-kosong.png) |
+| Semester aktif, total, dan pintasan | [Dashboard 1366 × 768](https://github.com/rahadyand/What-if/blob/dadd3b7b4f8796b63a5e509008b1d2f31082894b/docs/screenshots/38-dashboard-semester-aktif.png) |
+| Pemindahan semester, SKS, dan kehadiran | [Pengaturan mata kuliah](https://github.com/rahadyand/What-if/blob/dadd3b7b4f8796b63a5e509008b1d2f31082894b/docs/screenshots/39-pengaturan-sks-dan-kehadiran.png) |
+| Startup ulang dengan semester aktif | [Dashboard 960 × 650](https://github.com/rahadyand/What-if/blob/dadd3b7b4f8796b63a5e509008b1d2f31082894b/docs/screenshots/40-dashboard-960x650.png) |
+| Startup setelah migrasi skema 1 | [Belum dikelompokkan](https://github.com/rahadyand/What-if/blob/dadd3b7b4f8796b63a5e509008b1d2f31082894b/docs/screenshots/41-dashboard-migrasi.png) |
 
 ## Tahap 2 — Nilai Final, IP, dan IPK Aktual
 
@@ -167,13 +167,13 @@ JavaFX diperiksa pada 1366 × 768 dan 960 × 650 dengan basis data uji. Perhitun
 
 What If baru memakai target dari skala aktif. Skenario lama tetap menampilkan nilai dan target dengan skala historis. Rincian IPK menampilkan kontribusi dari semester yang belum lengkap. Calon mata kuliah berulang baru terhitung setelah dipilih secara eksplisit. Pemindahan mata kuliah mengubah IP semester yang bersangkutan dan mempertahankan kontribusi IPK.
 
-- [IP Semester Final 3,64](screenshots/42-ip-semester-final.png)
-- [Pratinjau nilai resmi](screenshots/43-finalisasi-resmi.png)
-- [IP 3,50 dengan cakupan 6 dari 12 SKS](screenshots/44-ip-sejauh-ini.png)
-- [Rincian kontribusi IPK](screenshots/45-rincian-ipk.png)
-- [Tinjau ulang dari jendela 960 × 650](screenshots/46-tinjau-final-960x650.png)
-- [Dashboard 960 × 650 setelah pembaruan](screenshots/47-ip-ipk-960x650.png)
-- [Pengaturan skala nilai](screenshots/48-pengaturan-skala.png)
+- [IP Semester Final 3,64](https://github.com/rahadyand/What-if/blob/dadd3b7b4f8796b63a5e509008b1d2f31082894b/docs/screenshots/42-ip-semester-final.png)
+- [Pratinjau nilai resmi](https://github.com/rahadyand/What-if/blob/dadd3b7b4f8796b63a5e509008b1d2f31082894b/docs/screenshots/43-finalisasi-resmi.png)
+- [IP 3,50 dengan cakupan 6 dari 12 SKS](https://github.com/rahadyand/What-if/blob/dadd3b7b4f8796b63a5e509008b1d2f31082894b/docs/screenshots/44-ip-sejauh-ini.png)
+- [Rincian kontribusi IPK](https://github.com/rahadyand/What-if/blob/dadd3b7b4f8796b63a5e509008b1d2f31082894b/docs/screenshots/45-rincian-ipk.png)
+- [Tinjau ulang dari jendela 960 × 650](https://github.com/rahadyand/What-if/blob/dadd3b7b4f8796b63a5e509008b1d2f31082894b/docs/screenshots/46-tinjau-final-960x650.png)
+- [Dashboard 960 × 650 setelah pembaruan](https://github.com/rahadyand/What-if/blob/dadd3b7b4f8796b63a5e509008b1d2f31082894b/docs/screenshots/47-ip-ipk-960x650.png)
+- [Pengaturan skala nilai](https://github.com/rahadyand/What-if/blob/dadd3b7b4f8796b63a5e509008b1d2f31082894b/docs/screenshots/48-pengaturan-skala.png)
 
 ## Tahap 3 — Proyeksi Dashboard dan batas 24 SKS
 
@@ -190,12 +190,12 @@ JavaFX diperiksa pada 1366 × 768 dan 960 × 650 dengan basis data demo. Skenari
 
 Form penambahan, pengaturan SKS, dan pemindahan menerima hasil akhir 24 serta menolak 25. Tes penyimpanan memeriksa aturan yang sama, termasuk penurunan semester lama dari 27 ke 26, penolakan kenaikan kembali, dan penyimpanan perubahan nama pada semester yang melampaui batas.
 
-- [Dashboard dengan IP dan IPK aktual maupun proyeksi](screenshots/49-dashboard-proyeksi.png)
-- [Kontribusi dan mata kuliah belum final di luar cakupan](screenshots/50-rincian-proyeksi-ipk.png)
-- [Dashboard pada 960 × 650](screenshots/51-dashboard-proyeksi-960x650.png)
-- [Penolakan 25 SKS dan input yang bisa dikoreksi](screenshots/52-validasi-25-sks.png)
-- [Semester dengan 24/24 SKS](screenshots/53-semester-24-sks.png)
-- [Status skenario per mata kuliah](screenshots/54-pilihan-skenario-per-mata-kuliah.png)
+- [Dashboard dengan IP dan IPK aktual maupun proyeksi](https://github.com/rahadyand/What-if/blob/dadd3b7b4f8796b63a5e509008b1d2f31082894b/docs/screenshots/49-dashboard-proyeksi.png)
+- [Kontribusi dan mata kuliah belum final di luar cakupan](https://github.com/rahadyand/What-if/blob/dadd3b7b4f8796b63a5e509008b1d2f31082894b/docs/screenshots/50-rincian-proyeksi-ipk.png)
+- [Dashboard pada 960 × 650](https://github.com/rahadyand/What-if/blob/dadd3b7b4f8796b63a5e509008b1d2f31082894b/docs/screenshots/51-dashboard-proyeksi-960x650.png)
+- [Penolakan 25 SKS dan input yang bisa dikoreksi](https://github.com/rahadyand/What-if/blob/dadd3b7b4f8796b63a5e509008b1d2f31082894b/docs/screenshots/52-validasi-25-sks.png)
+- [Semester dengan 24/24 SKS](https://github.com/rahadyand/What-if/blob/dadd3b7b4f8796b63a5e509008b1d2f31082894b/docs/screenshots/53-semester-24-sks.png)
+- [Status skenario per mata kuliah](https://github.com/rahadyand/What-if/blob/dadd3b7b4f8796b63a5e509008b1d2f31082894b/docs/screenshots/54-pilihan-skenario-per-mata-kuliah.png)
 
 ## Tahap 4 — Rencana Target IP dan IPK
 
@@ -211,8 +211,8 @@ Form penambahan, pengaturan SKS, dan pemindahan menerima hasil akhir 24 serta me
 
 JavaFX diperiksa pada 1366 × 768 dan 960 × 650 dengan basis data demo. Pengujian membuka kedua mode, memasukkan koma dan titik, mengoreksi input di atas batas skala, memeriksa **Sudah Memenuhi** setelah sumber awal lengkap, dan menyelesaikan hambatan SKS, skenario lama, serta pengulangan. Rekomendasi dibuka di What If sebagai draf baru. Batal keluar menjaga draf dan membuang draf mengembalikan pengguna ke Dashboard. Perbandingan sebelum dan sesudah memastikan mata kuliah, nilai final, skenario, serta pilihan Dashboard tetap sama ketika hanya merencanakan. Pilihan pengulangan dan pengganti sumber dalam dialog juga tidak tersimpan.
 
-- [Aksi planner pada Dashboard](screenshots/55-dashboard-aksi-planner.png)
-- [Target IP 3,50 dan batas 3,75](screenshots/56-target-ip-350.png)
-- [Rekomendasi B dan A](screenshots/57-kombinasi-ip-350.png)
-- [Batas IPK 3,705 pada jendela 960 × 650](screenshots/58-batas-ipk-3705.png)
-- [Tinjauan skenario lama dan pengganti sumber untuk sesi](screenshots/59-skenario-lama-planner.png)
+- [Aksi planner pada Dashboard](https://github.com/rahadyand/What-if/blob/dadd3b7b4f8796b63a5e509008b1d2f31082894b/docs/screenshots/55-dashboard-aksi-planner.png)
+- [Target IP 3,50 dan batas 3,75](https://github.com/rahadyand/What-if/blob/dadd3b7b4f8796b63a5e509008b1d2f31082894b/docs/screenshots/56-target-ip-350.png)
+- [Rekomendasi B dan A](https://github.com/rahadyand/What-if/blob/dadd3b7b4f8796b63a5e509008b1d2f31082894b/docs/screenshots/57-kombinasi-ip-350.png)
+- [Batas IPK 3,705 pada jendela 960 × 650](https://github.com/rahadyand/What-if/blob/dadd3b7b4f8796b63a5e509008b1d2f31082894b/docs/screenshots/58-batas-ipk-3705.png)
+- [Tinjauan skenario lama dan pengganti sumber untuk sesi](https://github.com/rahadyand/What-if/blob/dadd3b7b4f8796b63a5e509008b1d2f31082894b/docs/screenshots/59-skenario-lama-planner.png)
